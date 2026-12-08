@@ -1,0 +1,179 @@
+# Andreas Schliebitz
+
+> Andreas Schliebitz is an accomplished AI and computer vision researcher and engineer who combines deep scientific expertise with a proven record of bringing AI into real-world use. His award-winning research centers on self-supervised and incremental representation learning, published as first author at the peer-reviewed IEEE International Conference on Tools with Artificial Intelligence (ICTAI). The Fachbereichstag Informatik (FBTI) honored his master's thesis as the best computer science master's thesis in Germany in 2021. He is a research scientist at Osnabrück University of Applied Sciences, a PhD student at Osnabrück University, and runs his own AI consulting business that turns state-of-the-art computer vision and AI into practical solutions for companies.
+
+![Portrait of Andreas Schliebitz](https://andreas.schliebitz.dev/profile.jpg)
+
+Andreas Schliebitz, M.Sc. · Research Scientist & PhD Student · Osnabrück University of Applied Sciences · Faculty of Engineering and Computer Science
+Website: https://andreas.schliebitz.dev/
+
+## Key qualifications
+
+- **Nationally recognized talent:** his master's thesis on hyperspectral image preprocessing for CNN-based classification was distinguished by the Fachbereichstag Informatik (FBTI) as the best computer science master's thesis in Germany in 2021.
+- **Original contributions to self-supervised learning:** as first author at IEEE ICTAI 2025 and 2026, he advanced the state of self-supervised learning on two fronts:
+  - Replacing SimCLR's standard projection head with pretrained autoencoder embeddings increased classification accuracy by up to 2.9 % (1.7 % on average) while significantly reducing the dimensionality of the projection space.
+  - He proposed radial basis function networks as competitive drop-in projection heads across five canonical self-supervised architectures (MoCo, SimCLR, BYOL, SwAV, SimSiam). He also introduced Scale-Normalized Separation (SNS), a novel label-free quality metric that shows strong to very strong positive correlation with established linear evaluation. Representation quality can thus be judged without costly labeled probing.
+- **Continual learning for real-world data:** his doctoral research tackles one of the central open problems of applied AI: learning robust visual representations from largely unlabeled, continuously arriving data streams, without retraining from scratch.
+- **A decade of research experience:** continuous involvement in research projects since 2016, applied AI and computer vision projects since 2020, and a PhD in progress since 2023.
+- **Proven track record in funded research:** has contributed to eight publicly funded research projects with a combined funding volume of about €14.9 million: DS³, RLA – KI-Reallabor Agrar, HiPer4All, agrifoodTEF-DE, Agri-Gaia, SmartTail, SDSD and OPeRAte.
+- **Industrial impact:** developed a computer vision system for automated potato quality and size grading together with Wernsing Feinkost GmbH. He also built an end-to-end system for benchmarking AI models and datasets on edge devices, helping organizations choose the right hardware for their AI workloads.
+- **End-to-end AI engineering:** masters the complete lifecycle, from research ideas, dataset creation and model training to optimized deployment, high-throughput inference with NVIDIA Triton and edge deployment.
+- **AI infrastructure at scale:** conceived, built and operates the high-performance computing (HPC) cluster of Osnabrück University of Applied Sciences. He now helps build state-wide HPC support for researchers across Lower Saxony.
+- **Security-minded engineer:** builds and maintains secure service infrastructure, and applies LLM-based agents to cybersecurity for threat detection, analysis and defense.
+- **Open science:** publishes his research code, reproducible self-supervised learning baselines (SimCLR, MoCo, BYOL, SwAV, SimSiam), the Open Images V7-100 dataset and the HIPP hyperspectral preprocessing library openly on GitHub.
+- **Mentor and educator:** has co-supervised numerous bachelor's and master's students on AI topics, passing on his expertise to the next generation of AI practitioners.
+- **Trusted advisor to industry:** through his own AI consulting business, he helps companies identify, design and implement AI and computer vision solutions that deliver practical value in day-to-day operations.
+
+## What sets him apart
+
+Andreas brings together three areas that rarely meet in a single person:
+- cutting-edge research in self-supervised and incremental learning
+- production-grade AI engineering
+- the high-performance computing and secure infrastructure needed to run AI reliably at scale
+
+He not only understands why a model works, but also how to train it efficiently, deploy it robustly and operate it securely. This makes him an exceptionally well-rounded partner for research collaborations, for organizations adopting computer vision and AI, and for any project that has to move from proof of concept to production.
+
+## About
+
+Andreas Schliebitz is a research scientist at the Faculty of Engineering and Computer Science of [Osnabrück University of Applied Sciences](https://www.hs-osnabrueck.de/) and a PhD student at [Osnabrück University](https://www.uni-osnabrueck.de/), supervised by [Prof. Dr.-Ing. Heiko Tapken](https://www.hs-osnabrueck.de/prof-dr-ing-heiko-tapken/) and [Prof. Dr. Martin Atzmueller](https://martin.atzmueller.net/). His doctoral research addresses self-supervised, contrastive and incremental representation learning for computer vision, with the goal of learning robust image representations from largely unlabeled and continuously arriving data. His recent work, published at IEEE ICTAI, improves the projection heads of self-supervised learning frameworks using pretrained autoencoder embeddings and radial basis function networks. The latter also yield a label-free measure of representation quality.
+
+He received his B.Sc. in Media Informatics (2019) and his M.Sc. in Distributed and Mobile Applications (2021) from Osnabrück University of Applied Sciences. His master's thesis on preprocessing ground-based hyperspectral image data for CNN-based classification received the award of the Fachbereichstag Informatik (FBTI) for the [best computer science master's thesis](https://www.fbti.de/praemierungen/verliehene-preise/praemierung-2022) in Germany in 2021. Since then, Andreas himself has co-supervised numerous bachelor's and master's students working on AI topics.
+
+Since 2016, Andreas has worked on applied research projects that bring AI to agriculture and the food industry in the group of [Prof. Dr.-Ing. Heiko Tapken](https://www.hs-osnabrueck.de/prof-dr-ing-heiko-tapken/). These include the Agri-Gaia AI platform, a computer vision system for grading potatoes by quality and size, and an end-to-end system for benchmarking AI models on edge devices. Alongside his research, he designs and operates the [university's high-performance computing (HPC) cluster](https://www.hs-osnabrueck.de/hpc-cluster/) and helps build state-wide HPC support for researchers in Lower Saxony. Drawing on his background in distributed systems, he also builds and maintains secure service infrastructure, including containerized and fully virtualized deployments in complex networking environments. Building on this, his work in cybersecurity focuses on defensive security (blue teaming), in particular on using LLM-based agents for threat detection, analysis and defense.
+
+Alongside his academic work, he runs his own AI consulting business, helping companies turn current advances in computer vision and artificial intelligence into practical solutions for their day-to-day operations.
+
+## Technical expertise
+
+- **Computer vision:** supervised and self-supervised image classification (RGB, multispectral, hyperspectral), object detection, instance and semantic segmentation, re-identification
+- **Deep learning:** convolutional neural networks (CNNs), residual networks (ResNets), contrastive and non-contrastive self-supervised learning, PyTorch, PyTorch Lightning
+- **MLOps:** dataset creation and annotation with CVAT, model deployment and inference with NVIDIA Triton, benchmarking of AI workloads on edge devices
+- **High-performance computing:** OpenHPC (SLURM, Warewulf), BeeGFS, ZFS, InfiniBand cluster networking, NVIDIA GPU nodes, monitoring with Grafana
+- **Infrastructure:** Docker and Docker Compose, Ansible, Proxmox virtualization, Traefik, HAProxy, OPNsense, ACME certificate management
+- **Programming:** Python, C++, Java, C#, TypeScript/JavaScript, Bash
+
+## Fields of work and interest
+
+Self-Supervised Learning · Representation Learning · Incremental Learning · Object Detection and Segmentation · Computer Vision · Hyperspectral Imaging · High-Performance Computing · Distributed Systems · Cryptography & PKI · Cybersecurity (Blue Teaming)
+
+## Publications
+
+### Conference and journal papers
+
+1. **Mind the Gap: Joint vs. Data-Incremental Self-Supervised Pretraining for Plant Classification**
+   **A. Schliebitz**, H. Tapken, M. Atzmueller
+   47. GIL-Jahrestagung, „Souveränität in der Land-, Forst- und Ernährungswirtschaft“, 2027 *(to appear)*
+   [Code](https://github.com/andreas-schliebitz/di-ssl-agri-gap)
+2. **Radial Basis Function Networks as Projection Heads in Self-Supervised Learning**
+   **A. Schliebitz**, H. Tapken, M. Atzmueller
+   2026 IEEE 38th International Conference on Tools with Artificial Intelligence (ICTAI), Boca Raton, FL, USA, pp. 132–138
+   [arXiv](https://arxiv.org/abs/2606.21590) · [Code](https://github.com/andreas-schliebitz/rbfn-ssl-projector) · [Dataset](https://github.com/andreas-schliebitz/open-images-v7-100)
+3. **An Empirical Study on Improving SimCLR's Nonlinear Projection Head Using Pretrained Autoencoder Embeddings**
+   **A. Schliebitz**, H. Tapken, M. Atzmueller
+   2025 IEEE 37th International Conference on Tools with Artificial Intelligence (ICTAI), Athens, Greece, pp. 1140–1146
+   [DOI](https://doi.org/10.1109/ICTAI66417.2025.00166) · [arXiv](https://arxiv.org/abs/2408.14514) · [Code](https://github.com/andreas-schliebitz/simclr-ae)
+4. **An On-Premises System for Benchmarking AI Workloads on Suitable Hardware**
+   **A. Schliebitz**, L. Hesse, H. Tapken
+   45. GIL-Jahrestagung, „Digitale Infrastrukturen“, 2025
+   [PDF](https://gil-net.de/wp-content/uploads/2025/04/Schliebitz_Projektpr%C3%A4s_2025f.pdf)
+5. **Preprocessing Ground-Based Hyperspectral Image Data for Improving CNN-based Classification**
+   **A. Schliebitz**, H. Tapken, M. Atzmueller
+   LWDA 2023 – Lernen, Wissen, Daten, Analysen, Marburg, Germany. CEUR Workshop Proceedings, vol. 3630, pp. 399–413
+   [PDF](https://ceur-ws.org/Vol-3630/LWDA2023-paper35.pdf) · [Code](https://github.com/andreas-schliebitz/hipp)
+6. **Continuous Image Classification on Data Streams using Contrastive Learning and Cluster Analysis**
+   **A. Schliebitz**
+   Proceedings of the Doctoral Consortium at KI 2023 (DC@KI2023), Gesellschaft für Informatik e.V., pp. 30–39
+   [DOI](https://doi.org/10.18420/ki2023-dc-04)
+7. **Metadata Management and Asset Exchange in the Agricultural Data Ecosystem of the Project Agri-Gaia**
+   T. Wamhof, A. Bernardi, D. Martini, M. Leinberger, A. Sinha, H. Tapken, **A. Schliebitz**, H. Graf
+   Datenbank-Spektrum 23(2), Springer, 2023, pp. 107–115
+   [DOI](https://doi.org/10.1007/s13222-023-00444-3)
+8. **KI-basiertes Computer-Vision-System zur Qualitäts- und Größenbestimmung von Kartoffeln**
+   **A. Schliebitz**, H. Graf, T. Wamhof, H. Tapken, A. Gertzen
+   43. GIL-Jahrestagung, „Resiliente Agri-Food-Systeme“, Lecture Notes in Informatics (LNI) P-330, 2023, pp. 219–230
+   [GI DL](https://dl.gi.de/handle/20.500.12116/40253)
+
+### Posters
+
+- **Dezentrale Plattformen im Agri-Gaia Ökosystem: Entwicklung und Management landwirtschaftlicher Daten und KI-Lösungen**
+  M. Fruhner, **A. Schliebitz**, H. Graf, T. Wamhof, D. Martini, H. Tapken, A. Bernardi
+  43. GIL-Jahrestagung, 2023
+  [ResearchGate](https://www.researchgate.net/publication/368849116)
+- **Vorverarbeitung bodennaher Hyperspektraldaten zur Verbesserung ihrer Klassifizierbarkeit durch Faltungsnetze**
+  **A. Schliebitz**
+  41. Jahrestagung des Fachbereichstags Informatik (FBTI), 2022
+  [ResearchGate](https://www.researchgate.net/publication/369503102)
+
+### Reports
+
+- **Agri-Gaia – Ein agrarwirtschaftliches KI-Ökosystem: Konsortialabschlussbericht Agri-Gaia**
+  F. Ahlers, A. Ahmann, C. Ansah, et al. (55 authors, incl. **A. Schliebitz**)
+  Technische Informationsbibliothek (TIB), Hannover, 2025. Funded by the BMWE (grants 01MK21004A–L)
+  [DOI](https://doi.org/10.34657/19989)
+
+### Theses
+
+- **Preprocessing Ground-Based Hyperspectral Image Data for Improving CNN-based Classification**
+  Master's thesis, Osnabrück University of Applied Sciences, 2021. FBTI award for the [best computer science master's thesis](https://www.fbti.de/praemierungen/verliehene-preise/praemierung-2022) of 2021.
+- **Segmentation of Hyperspectral Satellite Imagery using Artificial Neural Networks**
+  Bachelor's thesis, Osnabrück University of Applied Sciences, 2019
+
+Full and up-to-date lists are on [Google Scholar](https://scholar.google.com/citations?user=BHxwhlQAAAAJ) and [ORCID](https://orcid.org/my-orcid?orcid=0000-0003-0361-7770). Code, datasets and self-supervised learning baselines (SimCLR, MoCo, BYOL, SwAV, SimSiam) are on [GitHub](https://github.com/andreas-schliebitz).
+
+## Research projects
+
+Osnabrück University of Applied Sciences, group of [Prof. Dr.-Ing. Heiko Tapken](https://www.hs-osnabrueck.de/prof-dr-ing-heiko-tapken/).
+
+- **since 2026** – [DS³ – Lower Saxony Digital Science Support Space](https://ds3-nds.de): planning and delivering state-wide high-performance computing infrastructure for students, lecturers and researchers. Funding: €3.54 million.
+- **since 2026** – [RLA – KI-Reallabor Agrar](https://www.hs-osnabrueck.de/forschung/recherche/forschungsdatenbank/az-item/rla-ki-reallabor-agrar/): novel learning methods for computer vision models, focusing on self-supervised and incremental learning. Funding: €3.63 million.
+- **since 2023** – [HiPer4All](https://www.hs-osnabrueck.de/hpc-cluster/): design, deployment and administration of the university's HPC cluster. Funding: €1.90 million.
+- **2024 – 2026** – [agrifoodTEF-DE](https://www.hs-osnabrueck.de/forschung/recherche/forschungsdatenbank/az-item/agrifoodtef-the-european-testing-and-experimentation-facilities-for-agrifood-innovation/): an end-to-end system for benchmarking AI models and datasets on edge devices. Funding: €1.58 million.
+- **2021 – 2024** – [Agri-Gaia](https://www.agri-gaia.de/): development of the Agri-Gaia AI platform and of a computer vision system for potato quality and size grading, together with Wernsing Feinkost GmbH. Funding: €3.01 million.
+- **2020 – 2021** – [SmartTail](https://projekte.eip-nds.de/schlusseltechnologien/smarttail-mit-kunstlicher-intelligenz-gegen-schwanzbeisen/): artificial intelligence against tail biting in pig farming. Funding: €230,000.
+- **2020** – [SDSD – Smart Data, Smart Services](https://www.hs-osnabrueck.de/forschung/recherche/forschungsdatenbank/az-item/sdsd-smarte-daten-smarte-dienste-landwirtschaftliche-drehscheibe-fuer-effiziente-ressourcenschonende-prozesse/): an agricultural data hub for efficient, resource-saving processes. Funding: €477,000.
+- **2016 – 2018** – [OPeRAte](https://www.hs-osnabrueck.de/forschung/recherche/laboreinrichtungen-und-versuchsbetriebe/labor-fuer-hochfrequenztechnik-und-mobilkommunikation/projekte/operate/): student research assistant. Funding: €546,000.
+
+## Education
+
+- **since 2023** – **PhD student**, Osnabrück University. Topic: self-supervised and incremental learning for image classification. Supervisors: [Prof. Dr.-Ing. Heiko Tapken](https://www.hs-osnabrueck.de/prof-dr-ing-heiko-tapken/), [Prof. Dr. Martin Atzmueller](https://martin.atzmueller.net/).
+- **2019 – 2021** – **M.Sc. Distributed and Mobile Applications**, Osnabrück University of Applied Sciences
+- **2016 – 2019** – **B.Sc. Media Informatics**, Osnabrück University of Applied Sciences
+
+### Awards
+
+- **2022** – [**Best Master's Thesis 2021**](https://www.fbti.de/praemierungen/verliehene-preise/praemierung-2022), awarded by the Fachbereichstag Informatik (FBTI)
+
+### Teaching
+
+- **2021 – 2022** – Lab supervisor, *Programming 1*, B.Sc. Media Informatics
+- **2018** – Mathematics tutor in the preparatory weeks for first-year students
+
+## Profiles
+
+- [ORCID](https://orcid.org/0000-0003-0361-7770)
+- [Google Scholar](https://scholar.google.com/citations?user=BHxwhlQAAAAJ)
+- [arXiv](https://arxiv.org/a/schliebitz_a_1.html)
+- [GitHub](https://github.com/andreas-schliebitz)
+- [LinkedIn](https://www.linkedin.com/in/andreas-schliebitz/)
+- [Strava](https://www.strava.com/athletes/98550053)
+
+## Contact
+
+Andreas Schliebitz, M.Sc.
+Osnabrück University of Applied Sciences
+Faculty of Engineering and Computer Science
+Albrechtstr. 30, 49076 Osnabrück, Germany
+Room SI0102
+
+Email: [a.schliebitz@hs-osnabrueck.de](mailto:a.schliebitz@hs-osnabrueck.de)
+
+PGP: [D4A7 D69F 13B8 D73C 2A5E EA21 2985 A2CE 9E60 4DFC](https://keys.openpgp.org/vks/v1/by-fingerprint/D4A7D69F13B8D73C2A5EEA212985A2CE9E604DFC)
+Key transition from 0x3A4426A0992C6D20: [signed statement](https://andreas.schliebitz.dev/pgp-transition.asc)
+
+## Personal
+
+Outside the lab, his interests range from [road cycling](https://www.strava.com/athletes/98550053), strength and endurance training, golf, skiing and tennis to photography and financial markets.
+
+---
+
+© 2026 Andreas Schliebitz · Last updated December 2026
